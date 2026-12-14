@@ -1005,9 +1005,17 @@ body {
         padding: 6px 10px;
     }
 }
-/* Подсветка активной кнопки в меню */
 .nav-link.active {
     color: #ffffff;
     background-color: #308ef8;
     transform: translateY(-2px);
+}
+.dropdown.open .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.dropdown.open .dropdown-arrow {
+    transform: rotate(180deg);
 }
